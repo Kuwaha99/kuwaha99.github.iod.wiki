@@ -31,6 +31,9 @@ grant dba to c##(부여할 user ID);  <--- database에 있는 모든 데이터�
 
 **ㅁc##user 로 접속**
 connect c##(user ID)/(비밀번호)
+sqlplus 접속후 다른 아이디로 접속하는 방법은 
+sqlplus "/ as sysdba" 후 connect(conn) c##(user ID)/(비밀번호)
+sqlplus c##(user ID)/(비밀번호)로 sqlplus 안들어가고 바로 접속하는 방법도 있음.
 
 **ㅁc##user 사용할 실습 테이블 생성하기**
 CREATE TABLE DEPT
