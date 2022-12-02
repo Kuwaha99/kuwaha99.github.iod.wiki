@@ -158,8 +158,10 @@ CREATE TABLE  market_2022                   <<--------market_2022테이블 생�
 
 
  테이블이 완성이되면 
+![1번 사진](https://user-images.githubusercontent.com/119403834/205190505-6fa4d80b-fc0c-4c04-a30f-9fcffe69fac7.jpg)
 
 사진1 처럼 테이블의 -부분을 클릭해서 확장해주어야 밑에 확장자가 나옵니다.
+![2번 사진](https://user-images.githubusercontent.com/119403834/205190525-400065ac-ae4f-4f7d-9f19-e902907f8ac9.jpg)
 
 사진 2 처럼 market_2022를 확인하고 우측 마우스 클릭후 데이터 임포트를 들어가서
               입력할 파일을 선택후 파일 내용이 개진다면 깨지지않도록 해주기 위해서는 
