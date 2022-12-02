@@ -24,6 +24,7 @@ not은
    2. 비교 연산자 : >, <, >=, <=, [!=, <>, ^=]
    3. 논리 연산자 : AND, OR, NOT
 
+
  ※ 기타 비교 연산자 4가지
    1.between A and b     <----->  not between A and B
    2.like                       <----->  not like
